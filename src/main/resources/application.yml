@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+jwt:
+  secret: "8750957312251dfacbe32b5eed0963d97264d112e2f674e4f40c61d85eac985e4080634c"
+
